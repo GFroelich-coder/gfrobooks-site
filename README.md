@@ -29,16 +29,13 @@ The full book list lives in one commented block in [`index.html`](index.html), b
 1. Open `index.html`.
 2. Find the imprint section the book belongs to (`Back Deck Books`, `Firelight Press`, or `Firefly Creek Books`). To add a new imprint, copy an existing `<section class="imprint">` and give it a new heading, one-line description, and `id`.
 3. Copy an existing `<article class="book-card">` and paste it inside that imprint's `.book-grid`.
-4. Update the exact title, the price, and the Amazon link. Use a plain `https://www.amazon.com/dp/ASIN` URL with no affiliate tags.
-5. Keep the button text as `View on Amazon`, with `target="_blank"` and `rel="noopener"`.
-6. If that imprint now has more than one book, remove the `single` class from its `.book-grid`. If it has only one book, keep `single`.
-7. Cover thumbnails are optional. When you have a cover, add this as the first child of the card, before `.book-body`:
+4. Add the cover file to `assets/covers/`, then update the cover path, exact title, price, and Amazon link. Use a plain `https://www.amazon.com/dp/ASIN` URL with no affiliate tags.
+5. Keep the cover linked to the same Amazon URL, with alt text `Cover of <book title>` and `loading="lazy"`.
+6. Keep the button text as `View on Amazon`, with `target="_blank"` and `rel="noopener"`.
+7. If that imprint now has more than one book, remove the `single` class from its `.book-grid`. If it has only one book, keep `single`.
+8. Add the new book to the commented book data list at the top of the `BOOK LIST` block, including its `cover` field.
 
-```html
-<img class="book-cover" src="assets/covers/example.jpg" alt="Cover of Book Title">
-```
-
-Keep the card to the title, price, and Amazon button. Do not add ratings, review claims, or sales language.
+Keep the card to the cover, title, price, and Amazon button. Do not add ratings, review claims, or sales language.
 
 ## Pages
 
@@ -47,3 +44,4 @@ Keep the card to the title, price, and Amazon button. Do not add ratings, review
 - `assets/site.css` — shared G-Fro Press styles
 - `assets/gfro-logo-192.png` — G-Fro Press logo, favicon, and apple-touch icon
 - `assets/back-deck-medallion-240.png`, `assets/firelight-press-bonfire-240.png`, `assets/firefly-creek-medallion-240.png` — imprint logos
+- `assets/covers/` — front cover images for each book
